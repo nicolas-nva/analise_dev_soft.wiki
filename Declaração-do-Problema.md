@@ -1,22 +1,38 @@
-# Documentação do Projeto
 ## Declaração do problema
 Estudantes de universidades enfrentam dificuldade de encontrar vagas de estágios para inserção na área que pretendem seguir. Isso se deve a:
+
   * Pouca ou nenhuma comunicação entre o ambiente corporativo com o ambiente acadêmico.
+
   * Dificuldade da vaga de alcançar o público correto.
+
   * Informações dispersas e incoerentes.
-  * Dificuldade de participação do processo seletivo
+
+  * Dificuldade de participação do processo seletivo.
+
   * Pouca transparência da empresa durante o processo.
+
 ## Declaração da solução
+
 Desenvolvimento de uma plataforma centralizada que conecte o ambiente acadêmico e corporativo, facilitando a comunicação dos stakelholders com os estudantes, e permitindo a divulgação e candidatura em processos seletivos de estágio, com total transparência e facilidade.
+
 ## Requisitos Funcionais
+
 * Cadastro e autenticação de usuários.
+
 * Criação e divulgação de vagas.
-* Candidatura de vagas
-* Cadastro e Edição de currículo
-* Acompanhamento de candidaturas e do processo seletivo
-* Filtragem (curso, tipo de vaga, etc)
+
+* Candidatura de vagas.
+
+* Cadastro e Edição de currículo.
+
+* Acompanhamento de candidaturas e do processo seletivo.
+
+* Filtragem (curso, tipo de vaga, etc).
+
 * Comunicação direta entre as partes envolvidas.
+
 ## Requisitos não funcionais
+
 * O tempo de carregamento das páginas deve se inferior a 2 segundos em conexões médias (4G ou banda larga de 10Mbps).
 
 * A plataforma deve permitir o aumento da capacidade (usuários simultâneos e volume de dados) por meio de instâncias adicionais de servidores, sem reestruturação da arquitetura.
